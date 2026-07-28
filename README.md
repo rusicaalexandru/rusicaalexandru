@@ -16,10 +16,26 @@
 - 🌱 I like figuring out how things work under the hood, and experimenting building my own 
 
 
-## 🧰 Technologies <p align="center"> <img src="https://skillicons.dev/icons?i=py,java,cs,html,css,js,ts&theme=light" /> </p> <p align="center"> <img src="https://skillicons.dev/icons?i=flask,spring,dotnet,nodejs,bun,git,github&theme=light" /> </p> <p align="center"> <img src="https://skillicons.dev/icons?i=postgres,sqlite,docker,pycharm,idea,androidstudio,vscode,visualstudio,figma,postman&theme=light" /> </p> <br> **Personal favorites** <p align="center"> 
-<img src="https://skillicons.dev/icons?i=blender,obsidian,godot&theme=light" height="48" /> 
-<img src="https://img.shields.io/badge/DaVinci_Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white" height="48" />
-<img src="https://img.shields.io/badge/Audacity-0000CC?style=for-the-badge&logo=audacity&logoColor=white" height="48" /><img src="https://github.com/renpy.png?size=64" height="48" /> </p>
+## 🧰 Technologies 
+<p align="center"> 
+  <img src="https://skillicons.dev/icons?i=py,java,cs,html,css,js,ts&theme=light" /> 
+</p> 
+<p align="center"> 
+  <img src="https://skillicons.dev/icons?i=flask,spring,dotnet,nodejs,bun,git,github&theme=light" /> 
+</p> 
+<p align="center"> 
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite,docker,pycharm,idea,androidstudio,vscode,visualstudio,figma,postman&theme=light" /> 
+</p> 
+
+<br> 
+
+**Personal favorites** 
+<p align="center"> 
+  <img src="https://skillicons.dev/icons?i=blender,obsidian,godot&theme=light" height="48" /> 
+  <img src="https://img.shields.io/badge/DaVinci_Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white" height="48" />
+  <img src="https://img.shields.io/badge/Audacity-0000CC?style=for-the-badge&logo=audacity&logoColor=white" height="48" />
+  <img src="https://github.com/renpy.png?size=64" height="48" /> 
+</p>
 
 
 <!--
