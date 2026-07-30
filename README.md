@@ -29,7 +29,7 @@
 
 <br> 
 
-**Personal favorites** 
+**Personal extra favorites** 
 <p align="center"> 
   <img src="https://skillicons.dev/icons?i=blender,obsidian,godot&theme=light" height="48" /> 
   <img src="https://img.shields.io/badge/DaVinci_Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white" height="48" />
